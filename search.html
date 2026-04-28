@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Doctor - MediFind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="search.css">
+    <style>
+        .nav-header { background: #00aeFF; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; color: white; }
+        .nav-header a { color: white; text-decoration: none; font-weight: 600; }
+        .location-btn { background-color: #34c759; margin-left: 10px; }
+        .emergency-btn { background-color: #ff3b30; margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <div class="nav-header">
+        <div class="logo">MediFind</div>
+        <a href="index.html">Home</a>
+    </div>
+    <header><h1>Real-Time Doctor Search</h1></header>
+    <main>
+        <section class="search-panel">
+            <h2>Filters</h2>
+            <input type="text" id="location" placeholder="City (e.g. Kolkata)">
+            <select id="doctor-type">
+                <option value="">All Specialties</option>
+                <option value="General Physician">General Physician</option>
+                <option value="Cardiologist">Cardiologist</option>
+                <option value="Pediatrician">Pediatrician</option>
+            </select>
+            <div class="filter-group">
+                <label><input type="checkbox" id="available-only"> Only Available</label>
+            </div>
+            <button id="search-button">Apply Filters</button>
+            <button id="location-button" class="location-btn">📍 Nearest Doctors</button>
+            <button id="emergency-button" class="emergency-btn">🚨 Emergency</button>
+        </section>
+        <section class="results-panel">
+            <h2>Available Doctors</h2>
+            <div id="doctor-list" class="doctor-list"></div>
+        </section>
+    </main>
+    <script type="module" src="search.js"></script>
+</body>
+</html>

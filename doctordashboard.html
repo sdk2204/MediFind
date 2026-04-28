@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Dashboard - MediFind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="search.css">
+    <style>
+        .dash-container { max-width: 600px; margin: 40px auto; background: white; padding: 30px; border-radius: 15px; text-align: center; }
+        .status-box { padding: 20px; margin: 20px 0; border-radius: 10px; font-size: 1.2rem; font-weight: 600; }
+        .online { background: #d4edda; color: #155724; }
+        .offline { background: #f8d7da; color: #721c24; }
+        .logout-btn { background: #666 !important; margin-top: 20px; }
+    </style>
+</head>
+<body style="background: #f0f2f5;">
+    <div class="dash-container">
+        <h1 id="welcome-name">Welcome, Doctor</h1>
+        <p id="doc-details"></p>
+        
+        <div id="status-indicator" class="status-box">Checking Status...</div>
+        
+        <button id="toggle-availability" style="width: 100%; font-size: 1.2rem;">Toggle Availability</button>
+        <button id="logout" class="logout-btn">Sign Out</button>
+    </div>
+    <script type="module" src="doctor-dashboard.js"></script>
+</body>
+</html>

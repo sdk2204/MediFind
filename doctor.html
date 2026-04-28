@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - MediFind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="search.css">
+    <style>
+        .admin-panel {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .msg { padding: 10px; margin-top: 10px; border-radius: 4px; display: none; }
+        .success { background: #d4edda; color: #155724; display: block; }
+        .nav-link { display: inline-block; margin-bottom: 20px; color: #00aeFF; text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Doctor Dashboard</h1>
+    </header>
+    <main>
+        <div class="admin-panel">
+            <a href="search.html" class="nav-link">← Back to Search</a>
+            <h2>Register New Doctor</h2>
+            <div class="form-group">
+                <label>Doctor Name</label>
+                <input type="text" id="doc-name" placeholder="Dr. John Doe">
+            </div>
+            <div class="form-group">
+                <label>Specialty</label>
+                <select id="doc-type">
+                    <option value="General Physician">General Physician</option>
+                    <option value="Cardiologist">Cardiologist</option>
+                    <option value="Pediatrician">Pediatrician</option>
+                    <option value="Dermatologist">Dermatologist</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" id="doc-location" placeholder="e.g. Kolkata">
+            </div>
+            <div class="form-group">
+                <label><input type="checkbox" id="doc-available" checked> Currently Available</label>
+            </div>
+            <div class="form-group">
+                <label><input type="checkbox" id="doc-homevisit"> Offers Home Visit</label>
+            </div>
+            <button id="submit-doc">Add Doctor to Directory</button>
+            <div id="message" class="msg"></div>
+        </div>
+    </main>
+    <script type="module" src="doctor.js"></script>
+</body>
+</html>

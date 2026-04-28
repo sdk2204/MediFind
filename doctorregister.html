@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Registration - MediFind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="search.css">
+    <style>
+        .reg-card { max-width: 500px; margin: 50px auto; padding: 30px; background: #fff; border-radius: 12px; }
+        .form-group { margin-bottom: 20px; }
+        input, select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; }
+    </style>
+</head>
+<body style="background: #001322;">
+    <div class="reg-card">
+        <h2 style="color: #005aaa;">Complete Your Profile</h2>
+        <div class="form-group"><label>Full Name</label><input type="text" id="reg-name"></div>
+        <div class="form-group">
+            <label>Specialty</label>
+            <select id="reg-type">
+                <option value="General Physician">General Physician</option>
+                <option value="Cardiologist">Cardiologist</option>
+                <option value="Pediatrician">Pediatrician</option>
+                <option value="Dermatologist">Dermatologist</option>
+            </select>
+        </div>
+        <div class="form-group"><label>Clinic Location</label><input type="text" id="reg-location"></div>
+        <div class="form-group"><label><input type="checkbox" id="reg-home" style="width: auto;"> Offers Home Visits</label></div>
+        <button id="complete-reg" style="width: 100%;">Create Profile</button>
+    </div>
+    <script type="module" src="doctor-register.js"></script>
+</body>
+</html>

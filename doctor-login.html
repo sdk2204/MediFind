@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Login - MediFind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header><div class="header"><div class="text">Doctor Portal</div></div></header>
+    <main>
+        <div class="bg">
+            <div class="textin">
+                <h1 id="auth-title">Verify Phone</h1>
+                
+                <div id="phone-section">
+                    <input class="boxes" id="phone-number" type="text" placeholder="+91 9876543210">
+                    <div id="recaptcha-container"></div>
+                    <div class="button" id="send-code">Send OTP</div>
+                </div>
+
+                <div id="otp-section" style="display: none;">
+                    <input class="boxes" id="otp-code" type="text" placeholder="Enter 6-digit OTP">
+                    <div class="button" id="verify-code">Verify & Login</div>
+                </div>
+
+                <p><a href="index.html" style="color: #00aeFF;">Back to Home</a></p>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="doctor-login.js"></script>
+</body>
+</html>

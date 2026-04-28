@@ -1,0 +1,205 @@
+@keyframes appear{
+    from{
+        opacity: 0.1;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+
+    }
+}
+@keyframes buttonhov{
+    from{
+        background-color: rgb(0, 136, 255, 1);
+    }
+    to{
+        background-color: rgba(0, 0, 0, 0.15555);
+    }
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+}
+body{
+    background-color: #080a0f;
+}
+.nav{
+    background-color: rgb(0, 136, 255);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: 2px solid rgb(0, 136, 255);
+}
+.logo{
+    font-size: 28px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo img{
+    height: 80px;
+    /* background-color: rgb(0, 0, 0); */
+}
+.boxes{
+    display: flex;
+    /* background-color: aquamarine; */
+    font-size: 28px;
+    font-weight: 600;
+}
+.box{
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    /* background-color: blue; */
+    
+}
+
+.box1{margin-right: 10px;}
+.box2{margin-left: 10px;}
+
+.box a{
+    display: inline-block;
+    padding: 10px 50px;
+}
+
+.box a,
+.box a:hover,
+.box a:link,
+.box a:visited,
+.box a:active{
+    text-decoration: none;
+}
+.box:hover{
+    /* background-color: rgb(0, 174, 255); */
+    /* border: 1px solid rgba(255, 255, 255, 0.46); */
+    border-radius: 30px;
+    animation: buttonhov 0.3s ease-in-out 0s forwards ;
+    box-sizing: border-box;
+    transform: scale(108%);
+}
+.main1{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    position: relative;
+    justify-content:space-between ;
+    margin: 20px;
+    align-items: center;
+    animation: appear 0.5s ease 0s 1;
+}
+
+.bg1{
+    /* background-color: rgb(0, 110, 73); */
+    width: 50vw;
+    height: 39.35vw;
+    position: relative;
+    right: 0px;
+}
+.bg1 img{
+    width: 50vw;
+    height: 39.35vw;
+    object-fit: cover;
+    object-position: right;
+    border-radius: 20px;
+}
+.text{
+    /* background-color: aqua; */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+.text h1 span{
+    color: rgb(0, 174, 255);
+    
+}
+
+.text p{
+    font-size: 18px;
+    margin-top: 10px;
+}
+.button{
+    font-weight: 600;
+    background-color: rgb(0, 90, 170);
+    height: fit-content;
+    width: fit-content;
+    font-size: 25px;
+    border: 3px solid rgb(0, 174, 255);
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    margin-top: 30px;
+}
+.button a,
+.button a:hover,
+.button a:link,
+.button a:visited,
+.button a:active{
+    text-decoration: none;
+    color: inherit;
+}
+.button:hover{
+    background-color: rgb(0, 174, 255);
+    transform: scale(105%);
+    transition: 0.3s ease;
+}
+
+.button a{
+    display: inline-block;
+    padding: 8px 30px;
+}
+
+.container{
+    margin: 50px 20px;
+    display: flex;
+    /* background-color: aqua; */
+    justify-content: space-between;
+    animation: appear ease;
+    animation-timeline: view();
+    animation-range: entry 0% cover 70%;
+}
+
+.col1{
+    flex-basis: 45%;
+}
+.col1 img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.col2{
+    flex-basis: 50%;
+    /* background-color: blue; */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+}
+.col2 h1{
+    color: rgb(0, 174, 255);
+    margin-left: 20px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-style: italic;
+}
+.col2 p{
+    font-size: 18px;
+    margin-right: 30px;
+}
+
+footer{
+    /* background-color: rgb(0, 90, 170); */
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
